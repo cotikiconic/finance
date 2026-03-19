@@ -1,0 +1,13 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.MyFinances" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorOnBackground">#275D6B</item>
+        <item name="android:windowBackground">#1C3043</item>
+        <item name="colorPrimary">#0A3343</item>
+        <item name="colorOnPrimary">#216178</item>
+        <item name="colorSecondary">#2C4C76</item>
+        <item name="colorOnSecondary">#5284B3</item>
+        <item name="colorAccent">@color/green_pale_light1</item>
+        <item name="errorAccessibilityLabel">@color/red</item>
+    </style>
+</resources>

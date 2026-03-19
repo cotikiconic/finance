@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="gray">#B8B8B8</color>
+    <color name="red">#FF5858</color>
+
+    <color name="red_light">#FFA3A3</color>
+    <color name="orange_light">#FFD3A3</color>
+    <color name="yellow_light">#FDFFAF</color>
+    <color name="green_light">#BAFFA3</color>
+    <color name="greenblue_light">#A3FFE3</color>
+    <color name="blue_light">#A3E2FF</color>
+    <color name="bluedark_light">#A3B7FF</color>
+    <color name="purple_light">#D6A3FF</color>
+    <color name="pink_light">#FFA3ED</color>
+
+    <color name="background_light">#C6AFFF</color>
+
+
+
+
+    <!--Фиолетовые цвета-->
+    <color name="purple_bright_light">#C6B0E7</color>
+    <color name="purple_bright_dark">#7B61C5</color>
+    <color name="purple_pale_light1">#FFF4FF</color>
+    <color name="purple_pale_light2">#E0B5DF</color>
+    <color name="purple_pale_dark1">#8179CA</color>
+    <color name="purple_pale_dark2">#50428E</color>
+    <color name="purple_superdark">#2C0942</color>
+    <color name="purple_hint">#694B7E</color>
+    <!--Синие цвета-->
+    <color name="blue_bright_light">#B0CCED</color>
+    <color name="blue_bright_dark">#FF586AB8</color>
+    <color name="blue_pale_light1">#F2F2FF</color>
+    <color name="blue_pale_light2">#ADA7DB</color>
+    <color name="blue_pale_dark1">#FF5471C4</color>
+    <color name="blue_pale_dark2">#FF304A89</color>
+    <color name="blue_superdark">#090D42</color>
+    <color name="blue_hint">#4B617E</color>
+    <!--Зеленые цвета-->
+    <color name="green_bright_light">#B7F2D6</color>
+    <color name="green_bright_dark">#67A4B1</color>
+    <color name="green_pale_light1">#F0FDFF</color>
+    <color name="green_pale_light2">#A5DADB</color>
+    <color name="green_pale_dark1">#54A1BD</color>
+    <color name="green_pale_dark2">#27627A</color>
+    <color name="green_superdark">#093342</color>
+    <color name="green_hint">#4B7E70</color>
+    <!--Темные цвета-->
+    <color name="dark1">#27556B</color>
+    <color name="dark2">#1C2843</color>
+    <color name="dark3">#0A2743</color>
+    <color name="dark4">#1B518E</color>
+    <color name="dark5">#2C4C76</color>
+    <color name="dark6">#5284B3</color>
+    <color name="dark_hint">#7993B6</color>
+</resources>

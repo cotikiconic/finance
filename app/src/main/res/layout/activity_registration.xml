@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".RegistrationActivity">
+
+    <ImageView
+        android:id="@+id/reg_iv_background"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:src="@drawable/background"
+        android:scaleType="centerCrop"/>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:gravity="center">
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center"
+            android:layout_marginBottom="30dp">
+            <ImageView
+                android:layout_width="50dp"
+                android:layout_height="50dp"
+                android:src="@drawable/ic_registration"/>
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Регистрация"
+                android:layout_marginStart="20dp"
+                android:fontFamily="@font/font_bold"
+                android:textSize="30dp"
+                android:textColor="?attr/colorAccent"/>
+        </LinearLayout>
+        <EditText
+            android:id="@+id/reg_et_name"
+            android:layout_width="250dp"
+            android:layout_height="wrap_content"
+            android:textColorHint="?attr/colorControlNormal"
+            android:fontFamily="@font/font_normal"
+            android:textColor="?attr/colorAccent"
+            android:hint="введите имя"/>
+        <EditText
+            android:id="@+id/reg_et_email"
+            android:layout_width="250dp"
+            android:layout_height="wrap_content"
+            android:textColorHint="?attr/colorControlNormal"
+            android:fontFamily="@font/font_normal"
+            android:textColor="?attr/colorAccent"
+            android:hint="введите почту"/>
+        <EditText
+            android:id="@+id/reg_et_password"
+            android:layout_width="250dp"
+            android:layout_height="wrap_content"
+            android:textColorHint="?attr/colorControlNormal"
+            android:fontFamily="@font/font_normal"
+            android:textColor="?attr/colorAccent"
+            android:hint="введите пароль"/>
+        <EditText
+            android:id="@+id/reg_et_passwordrepeat"
+            android:layout_width="250dp"
+            android:layout_height="wrap_content"
+            android:textColorHint="?attr/colorControlNormal"
+            android:fontFamily="@font/font_normal"
+            android:textColor="?attr/colorAccent"
+            android:hint="повторите пароль"
+            android:layout_marginBottom="30dp"/>
+        <TextView
+            android:id="@+id/reg_tv_reg"
+            android:layout_width="260dp"
+            android:layout_height="60dp"
+            android:background="@drawable/rectangle_rounded25"
+            android:text="зарегистрироваться"
+            android:textSize="20dp"
+            android:fontFamily="@font/font_normal"
+            android:gravity="center"
+            android:textColor="?attr/colorAccent"
+            android:layout_marginBottom="20dp"/>
+        <TextView
+            android:id="@+id/reg_tv_haveprofile"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Уже есть аккаунт? Войти"
+            android:fontFamily="@font/font_light"
+            android:textSize="16dp"
+            android:textColor="?attr/colorAccent"/>
+    </LinearLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>
